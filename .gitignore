@@ -1,0 +1,15 @@
+# Market data (tens of GB) - download with scripts/00_download_tardis.py
+data/
+
+# Large regenerated run tables
+results/**/runs.csv
+results/**/grid.csv
+results/**/minute_pnl.npy
+results/audit/gaps.csv
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env

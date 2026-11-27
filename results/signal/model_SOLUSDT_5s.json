@@ -1,0 +1,25 @@
+{
+  "symbol": "SOLUSDT",
+  "horizon": "5s",
+  "features": [
+    "imb1",
+    "imb5",
+    "micro_bp",
+    "flow_1s",
+    "flow_10s",
+    "flow_60s"
+  ],
+  "coef": {
+    "imb1": 0.5418422509025242,
+    "imb5": 0.3081589737703631,
+    "micro_bp": 0.028317178601161747,
+    "flow_1s": 0.11751775594269982,
+    "flow_10s": 0.012182559806458354,
+    "flow_60s": -0.05417993452112232
+  },
+  "intercept_dropped": 0.01612993499467835,
+  "fit_on": "tune (all 36 days), 1 s subsample",
+  "target": "ret_fwd_5s (bp)",
+  "pred_std_bp": 0.4276502143339452,
+  "pred_clip_bp": 1.1639598856928604
+}

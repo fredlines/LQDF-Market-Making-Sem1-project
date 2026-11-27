@@ -1,0 +1,25 @@
+{
+  "symbol": "ETHUSDT",
+  "horizon": "5s",
+  "features": [
+    "imb1",
+    "imb5",
+    "micro_bp",
+    "flow_1s",
+    "flow_10s",
+    "flow_60s"
+  ],
+  "coef": {
+    "imb1": 0.3043860285416469,
+    "imb5": 0.2647417707026587,
+    "micro_bp": -0.30831426488693753,
+    "flow_1s": 0.046133794671523565,
+    "flow_10s": -0.017568863182992518,
+    "flow_60s": -0.06796194356930203
+  },
+  "intercept_dropped": 0.01092520210336874,
+  "fit_on": "tune (all 36 days), 1 s subsample",
+  "target": "ret_fwd_5s (bp)",
+  "pred_std_bp": 0.3501152923811576,
+  "pred_clip_bp": 0.6359311109272161
+}

@@ -1,0 +1,95 @@
+{
+  "frozen_at_utc": "2026-11-22T23:35:53+00:00",
+  "code_hash": "e01420d9e7730d83",
+  "objective": "across-days Sharpe of daily net PnL, conservative fills, -0.5 bp fee, tune/",
+  "params": {
+    "ETHUSDT": {
+      "S1": {
+        "delta_bp": 3.0,
+        "k_bp": 0.0,
+        "alpha": 0.0,
+        "tune_sharpe": 8.712442919617098,
+        "tune_sharpe_ci": [
+          2.1927713757417644,
+          17.86815970580998
+        ],
+        "tune_mean_daily_pnl": 765.1035830785573,
+        "tune_mean_first_half": 1181.623600694521,
+        "tune_mean_second_half": 348.58356546259364,
+        "n_combinations_searched": 8
+      },
+      "S2": {
+        "delta_bp": 8.0,
+        "k_bp": 10.0,
+        "alpha": 0.0,
+        "tune_sharpe": 12.799755303113566,
+        "tune_sharpe_ci": [
+          6.821027149741232,
+          20.621797483806194
+        ],
+        "tune_mean_daily_pnl": 277.3541492946811,
+        "tune_mean_first_half": 370.61441910524536,
+        "tune_mean_second_half": 184.09387948411694,
+        "n_combinations_searched": 32
+      },
+      "S3": {
+        "delta_bp": 8.0,
+        "k_bp": 10.0,
+        "alpha": 2.0,
+        "tune_sharpe": 13.685436788709032,
+        "tune_sharpe_ci": [
+          8.039281317737409,
+          20.908259669232486
+        ],
+        "tune_mean_daily_pnl": 326.57555838652166,
+        "tune_mean_first_half": 446.7449918828689,
+        "tune_mean_second_half": 206.40612489017445,
+        "n_combinations_searched": 96
+      }
+    },
+    "SOLUSDT": {
+      "S1": {
+        "delta_bp": 8.0,
+        "k_bp": 0.0,
+        "alpha": 0.0,
+        "tune_sharpe": 1.8622978607561727,
+        "tune_sharpe_ci": [
+          -4.441608964744818,
+          8.44754698495463
+        ],
+        "tune_mean_daily_pnl": 244.00317163902153,
+        "tune_mean_first_half": 290.61931108631575,
+        "tune_mean_second_half": 197.3870321917273,
+        "n_combinations_searched": 8
+      },
+      "S2": {
+        "delta_bp": 8.0,
+        "k_bp": 1.0,
+        "alpha": 0.0,
+        "tune_sharpe": 1.8820577548993624,
+        "tune_sharpe_ci": [
+          -4.281823531953907,
+          8.497897504649918
+        ],
+        "tune_mean_daily_pnl": 208.6078974051446,
+        "tune_mean_first_half": 234.81309413797487,
+        "tune_mean_second_half": 182.40270067231432,
+        "n_combinations_searched": 32
+      },
+      "S3": {
+        "delta_bp": 8.0,
+        "k_bp": 1.0,
+        "alpha": 0.5,
+        "tune_sharpe": 2.8521536273242183,
+        "tune_sharpe_ci": [
+          -3.292001253813759,
+          9.541441124439709
+        ],
+        "tune_mean_daily_pnl": 319.7084908755035,
+        "tune_mean_first_half": 346.4694309534355,
+        "tune_mean_second_half": 292.9475507975715,
+        "n_combinations_searched": 96
+      }
+    }
+  }
+}
